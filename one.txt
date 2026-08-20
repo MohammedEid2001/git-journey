@@ -1,1 +1,246 @@
 one
+Microsoft Windows [Version 10.0.19045.6466]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Mohammed>git --version
+git version 2.55.0.windows.4
+
+C:\Users\Mohammed>cd desktop
+
+C:\Users\Mohammed\Desktop>mkdir git-one
+
+C:\Users\Mohammed\Desktop>cd git-one
+
+C:\Users\Mohammed\Desktop\git-one>touch one.txt
+'touch' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Mohammed\Desktop\git-one>touch one.txt
+'touch' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Mohammed\Desktop\git-one>null one.txt
+'null' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Mohammed\Desktop\git-one>copy null one.txt
+The system cannot find the file specified.
+
+C:\Users\Mohammed\Desktop\git-one>type null > one.txt
+The system cannot find the file specified.
+
+C:\Users\Mohammed\Desktop\git-one>one.txt
+
+C:\Users\Mohammed\Desktop\git-one>
+[main 2026-08-20T10:10:35.732Z] StorageMainService: creating application shared storage
+[main 2026-08-20T10:10:36.111Z] [shared storage] Creating shared storage database at 'c:\Users\Mohammed\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
+[main 2026-08-20T10:10:36.117Z] [shared storage] Initializing fallback application storage (path: c:\Users\Mohammed\AppData\Roaming\Code\User\globalStorage\state.vscdb)
+[main 2026-08-20T10:10:36.173Z] [shared storage] Fallback application storage initialized with 144 items
+[main 2026-08-20T10:10:36.193Z] update#setState idle
+[main 2026-08-20T10:10:36.255Z] update#doCheckForUpdates - application was updating to version a5b500951314efd502d07465bd138dfbd714a960
+[main 2026-08-20T10:10:36.271Z] update#setState downloading
+[main 2026-08-20T10:10:36.271Z] update#setState downloaded
+[main 2026-08-20T10:10:36.277Z] update#doCheckForUpdates - successfully applied update to version a5b500951314efd502d07465bd138dfbd714a960
+[main 2026-08-20T10:10:37.553Z] AgentHostProcessManager: agent host started
+(node:21436) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Code --trace-deprecation ...` to show where the warning was created)
+[main 2026-08-20T10:10:42.038Z] [AgentHost:stderr] Unknown channel: agentHostProtocol
+Unknown channel: agentHostProtocol
+Unknown channel: agentHostProtocol
+
+[main 2026-08-20T10:10:42.124Z] [AgentHost:stderr] Unknown channel: agentHostProtocol
+Unknown channel: agentHostProtocol
+Unknown channel: agentHostProtocol
+Unknown channel: agentHostProtocol
+
+[main 2026-08-20T10:10:42.176Z] [AgentHost:stderr] Unknown channel: agentHostProtocol
+Unknown channel: agentHostProtocol
+
+[main 2026-08-20T10:10:53.343Z] Extension host with pid 11668 exited with code: 0, signal: unknown.
+[main 2026-08-20T10:10:53.485Z] Extension host with pid 20572 exited with code: 0, signal: unknown.
+[main 2026-08-20T10:11:08.654Z] Extension host with pid 21612 exited with code: 0, signal: unknown.
+two.txt
+'two.txt' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Mohammed\Desktop\git-one>two.txt
+'two.txt' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Mohammed\Desktop\git-one>type nul > one.txt
+
+C:\Users\Mohammed\Desktop\git-one>type nul > two.txt
+
+C:\Users\Mohammed\Desktop\git-one>mkdir myfolder
+
+C:\Users\Mohammed\Desktop\git-one>type nul > three.txt
+
+C:\Users\Mohammed\Desktop\git-one>cd ..
+
+C:\Users\Mohammed\Desktop>cd git_one
+The system cannot find the path specified.
+
+C:\Users\Mohammed\Desktop>cd git-one
+
+C:\Users\Mohammed\Desktop\git-one>open .
+'open' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Mohammed\Desktop\git-one>exploerer .
+'exploerer' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Mohammed\Desktop\git-one>explorer
+
+C:\Users\Mohammed\Desktop\git-one>explorer .
+
+C:\Users\Mohammed\Desktop\git-one>git init
+Initialized empty Git repository in C:/Users/Mohammed/Desktop/git-one/.git/
+
+C:\Users\Mohammed\Desktop\git-one>ls
+'ls' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Mohammed\Desktop\git-one>ls -la
+'ls' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Mohammed\Desktop\git-one>dir
+ Volume in drive C is Windows
+ Volume Serial Number is A28B-FE34
+
+ Directory of C:\Users\Mohammed\Desktop\git-one
+
+08/20/2026  12:14 PM    <DIR>          .
+08/20/2026  12:14 PM    <DIR>          ..
+08/20/2026  12:12 PM    <DIR>          myfolder
+08/20/2026  12:11 PM                 0 one.txt
+08/20/2026  12:12 PM                 0 three.txt
+08/20/2026  12:12 PM                 0 two.txt
+               3 File(s)              0 bytes
+               3 Dir(s)  11,689,185,280 bytes free
+
+C:\Users\Mohammed\Desktop\git-one>dir /a
+ Volume in drive C is Windows
+ Volume Serial Number is A28B-FE34
+
+ Directory of C:\Users\Mohammed\Desktop\git-one
+
+08/20/2026  12:14 PM    <DIR>          .
+08/20/2026  12:14 PM    <DIR>          ..
+08/20/2026  12:14 PM    <DIR>          .git
+08/20/2026  12:12 PM    <DIR>          myfolder
+08/20/2026  12:11 PM                 0 one.txt
+08/20/2026  12:12 PM                 0 three.txt
+08/20/2026  12:12 PM                 0 two.txt
+               3 File(s)              0 bytes
+               4 Dir(s)  11,688,861,696 bytes free
+
+C:\Users\Mohammed\Desktop\git-one>cd ..
+
+C:\Users\Mohammed\Desktop>git clone https://github.com/MohammedEid2001/git-journey.git
+Cloning into 'git-journey'...
+remote: Enumerating objects: 6, done.
+remote: Counting objects: 100% (6/6), done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 6 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (6/6), done.
+
+C:\Users\Mohammed\Desktop>/a
+'/a' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Mohammed\Desktop>dir
+ Volume in drive C is Windows
+ Volume Serial Number is A28B-FE34
+
+ Directory of C:\Users\Mohammed\Desktop
+
+08/20/2026  12:23 PM    <DIR>          .
+08/20/2026  12:23 PM    <DIR>          ..
+01/19/2022  04:22 PM    <DIR>          Adobe Animate CC 2019 v19.1.349
+12/04/2021  03:52 PM       212,426,752 blender-3.0.0-windows-x64.msi
+04/24/2022  02:31 PM       119,629,490 commandlinetools-win-8092744_latest.zip
+10/06/2025  04:28 PM    <DIR>          cs50 intro to ai
+04/16/2022  10:07 PM       194,712,058 dartsdk-windows-x64-release.zip
+03/07/2026  06:59 AM    <DIR>          digital image processing
+03/23/2026  04:23 AM             2,265 Discord.lnk
+04/14/2024  04:50 PM           133,038 document.pdf
+12/20/2025  12:13 AM    <DIR>          freeglut
+08/20/2026  12:24 PM    <DIR>          git-journey
+08/20/2026  12:14 PM    <DIR>          git-one
+06/26/2025  06:48 PM             3,017 Google Meet  Online Web and Video Conferencing Calls   Google Workspace.lnk
+08/20/2026  12:07 PM    <DIR>          graduation project
+07/11/2025  11:00 PM             2,403 Hassan - Chrome.lnk
+09/24/2025  09:34 PM    <DIR>          HELLO
+06/21/2025  10:19 PM             2,381 LM Studio.lnk
+12/02/2021  08:44 AM               886 MinGW Installer.lnk
+10/22/2022  08:57 AM           147,257 nice_sequence.exe
+06/21/2025  07:46 PM             2,457 Personal - Edge.lnk
+07/23/2026  09:23 AM    <DIR>          phone
+12/20/2023  01:44 AM             2,638 PowerPoint 2013.lnk
+03/20/2026  03:49 AM    <DIR>          problem solving
+01/27/2022  01:35 PM         7,132,528 psiphon3.exe
+03/24/2026  08:59 PM    <DIR>          replaced
+06/19/2025  09:56 PM             1,048 Telegram.lnk
+12/15/2023  05:12 PM        42,681,512 tsetup-x64.4.12.2.exe
+01/24/2026  06:51 PM    <DIR>          university
+01/11/2026  04:12 PM             1,416 Visual Studio Code.lnk
+08/22/2019  03:28 AM           109,512 WinRaR.zip
+01/15/2023  07:46 PM             6,187 work.xlsx
+              18 File(s)    576,996,845 bytes
+              14 Dir(s)  11,684,569,088 bytes free
+
+C:\Users\Mohammed\Desktop>dir /b
+Adobe Animate CC 2019 v19.1.349
+blender-3.0.0-windows-x64.msi
+commandlinetools-win-8092744_latest.zip
+cs50 intro to ai
+dartsdk-windows-x64-release.zip
+digital image processing
+Discord.lnk
+document.pdf
+freeglut
+git-journey
+git-one
+Google Meet  Online Web and Video Conferencing Calls   Google Workspace.lnk
+graduation project
+Hassan - Chrome.lnk
+HELLO
+LM Studio.lnk
+MinGW Installer.lnk
+nice_sequence.exe
+Personal - Edge.lnk
+phone
+PowerPoint 2013.lnk
+problem solving
+psiphon3.exe
+replaced
+Telegram.lnk
+tsetup-x64.4.12.2.exe
+university
+Visual Studio Code.lnk
+WinRaR.zip
+work.xlsx
+
+C:\Users\Mohammed\Desktop>cd git-journey
+
+C:\Users\Mohammed\Desktop\git-journey>dir /b
+one.txt
+two.txt
+
+C:\Users\Mohammed\Desktop\git-journey>dir /a
+ Volume in drive C is Windows
+ Volume Serial Number is A28B-FE34
+
+ Directory of C:\Users\Mohammed\Desktop\git-journey
+
+08/20/2026  12:24 PM    <DIR>          .
+08/20/2026  12:24 PM    <DIR>          ..
+08/20/2026  12:24 PM    <DIR>          .git
+08/20/2026  12:24 PM                 5 one.txt
+08/20/2026  12:24 PM                 5 two.txt
+               2 File(s)             10 bytes
+               3 Dir(s)  11,688,456,192 bytes free
+
+C:\Users\Mohammed\Desktop\git-journey>
